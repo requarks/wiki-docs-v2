@@ -2,11 +2,14 @@
 title: Configuration
 description: Detailed configuration options for Wiki.js
 published: true
-date: 2021-02-22T18:32:32.630Z
+date: 2026-12-21T05:14:22.124Z
 tags: 
 editor: markdown
 dateCreated: 2020-01-12T21:12:06.291Z
 ---
+
+> **You are viewing the documentation for Wiki.js 2.x.** For the newer Wiki.js 3.x, go to [docs.js.wiki](https://docs.js.wiki) instead.
+{.is-warning}
 
 A config file, named `config.yml`, must be located at the root of your Wiki.js installation.
 
