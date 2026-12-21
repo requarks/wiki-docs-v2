@@ -2,14 +2,14 @@
 title: Wiki.js
 description: Official Documentation for 2.x
 published: true
-date: 2026-11-02T05:42:32.136Z
+date: 2026-12-21T05:12:11.734Z
 tags: 
 editor: markdown
 dateCreated: 2019-02-15T04:20:30.188Z
 ---
 
 > **You are viewing the documentation for Wiki.js 2.x.** For the newer Wiki.js 3.x, go to [docs.js.wiki](https://docs.js.wiki) instead.
-{.is-info}
+{.is-warning}
 
 # Getting Started
 
