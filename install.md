@@ -2,11 +2,14 @@
 title: Installation
 description: How to install Wiki.js
 published: true
-date: 2026-09-15T04:49:51.739Z
+date: 2026-12-21T05:12:38.596Z
 tags: setup
 editor: markdown
 dateCreated: 2019-02-15T04:22:28.058Z
 ---
+
+> **You are viewing the documentation for Wiki.js 2.x.** For the newer Wiki.js 3.x, go to [docs.js.wiki](https://docs.js.wiki) instead.
+{.is-warning}
 
 > Before going any further, make sure you meet all the [requirements](/install/requirements).
 {.is-info}
