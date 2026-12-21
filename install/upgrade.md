@@ -2,11 +2,14 @@
 title: Upgrade
 description: How to upgrade to the latest version
 published: true
-date: 2026-10-04T22:09:40.159Z
+date: 2026-12-21T05:13:32.567Z
 tags: setup
 editor: markdown
 dateCreated: 2019-02-15T23:53:12.166Z
 ---
+
+> **You are viewing the documentation for Wiki.js 2.x.** For the newer Wiki.js 3.x, go to [docs.js.wiki](https://docs.js.wiki) instead.
+{.is-warning}
 
 > **DO NOT** upgrade from `1.0.x` using these instructions! Use the [Migrate from Wiki.js v1.x](/install/migrate) instructions instead. These instructions are for `2.x` installations.
 {.is-danger}
