@@ -2,11 +2,14 @@
 title: Requirements
 description: Prerequisites to install Wiki.js
 published: true
-date: 2026-05-04T10:54:21.206Z
+date: 2026-12-21T05:12:25.593Z
 tags: setup
 editor: markdown
 dateCreated: 2019-02-15T04:21:32.940Z
 ---
+
+> **You are viewing the documentation for Wiki.js 2.x.** For the newer Wiki.js 3.x, go to [docs.js.wiki](https://docs.js.wiki) instead.
+{.is-warning}
 
 # Server Requirements
 
