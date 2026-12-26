@@ -2,7 +2,7 @@
 title: Release Notes
 description: List of new features, bug fixes and improvements
 published: true
-date: 2026-11-02T05:41:18.097Z
+date: 2026-12-26T13:13:43.522Z
 tags: 
 editor: markdown
 dateCreated: 2019-05-26T03:34:27.819Z
@@ -16,7 +16,7 @@ dateCreated: 2019-05-26T03:34:27.819Z
 - **Website**: [js.wiki](https://js.wiki)
 - **Documentation**: [docs.js.wiki](https://docs.js.wiki)
 
-# Legacy - 2.5.317
+# Legacy - 2.5.318
 
 Release notes have moved to GitHub:
 > https://github.com/requarks/wiki-v2/releases
